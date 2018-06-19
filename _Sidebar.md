@@ -1,6 +1,6 @@
 ## Xiang JavaWeb 学习笔记
 
-* [Day0203 XML](BigMass/xiang_方立勋_java_web_30days_notes/day0203/day0203.md)
+* [Day0203 XML](https://github.com/ugoood/BigMass/blob/master/xiang_方立勋_java_web_30days_notes/day0203/day0203.md)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
