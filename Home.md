@@ -18,4 +18,3 @@ Welcome to the Xiang's JavaWeb wiki. The contents of the wiki will be updated co
 * [day17-dbutils 和 jdbc 多表操作](https://github.com/ugoood/BigMass/blob/master/xiang_%E6%96%B9%E7%AB%8B%E5%8B%8B_java_web_30days_notes/day17-dbutils%20%E5%92%8C%20jdbc%20%E5%A4%9A%E8%A1%A8%E6%93%8D%E4%BD%9C/day17.md)
 * [day19-Servlet Filter](https://github.com/ugoood/BigMass/blob/master/xiang_%E6%96%B9%E7%AB%8B%E5%8B%8B_java_web_30days_notes/day19-Servlet%20Filter/day19.md)
 * [day20-权限系统设计](https://github.com/ugoood/BigMass/blob/master/xiang_%E6%96%B9%E7%AB%8B%E5%8B%8B_java_web_30days_notes/day20-%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/day20.md)
-* [To be Continued]()
